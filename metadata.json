@@ -1,0 +1,6 @@
+{
+  "name": "Elim Dental Clinic",
+  "description": "Bright Smiles, Gentle Care in Rongai. Affordable, pain-free family dental care at Macjo Arcade, 9D Magadi Road, Ongata Rongai, Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
